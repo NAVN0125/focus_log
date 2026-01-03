@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="focus_log.css">
+    <script src="focus_log.js" defer></script>
+</head>
+
+<body>
+    <main>
+        <h2 class="mb-50px">Nav's Entry Logger</h2>
+        <textarea rows="4" id="text_entry" placeholder="What did I worked on today?"></textarea>
+        <div class="slider">
+            <input type="range" min="0" max="10" value="5" id="productivity_slider">
+            <p id="display_productivity">5</p>
+        </div>
+        <button id="save_btn">Save</button>
+        <table>
+            <thead>
+                <tr>
+                    <th>Date</th>
+                    <th>Productivity</th>
+                    <th>Log</th>
+                </tr>
+            </thead>
+            <tbody id="log_table"></tbody>
+        </table>
+        <h3>Streak: <span id="streak_counter">0</span></h3>
+    </main>
+</body>
+
+</html>
